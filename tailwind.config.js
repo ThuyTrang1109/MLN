@@ -1,0 +1,48 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+
+  theme: {
+    extend: {
+      colors: {
+        soviet: {
+          red: "#da251d",
+          gold: "#ffcd00",
+          orange: "#f59e0b",
+          white: "#ffffff",
+          offwhite: "#fff9f9",
+          darkred: "#b01d16",
+        },
+      },
+
+      fontFamily: {
+        sans: [
+          "Be Vietnam Pro",
+          "Inter",
+          "system-ui",
+          "Segoe UI",
+          "Roboto",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif",
+        ],
+
+        serif: [
+          "Merriweather",
+          "Times New Roman",
+          "serif",
+        ],
+      },
+
+      boxShadow: {
+        "red-glow": "0 0 15px rgba(218, 37, 29, 0.2)",
+        "gold-glow": "0 0 15px rgba(245, 158, 11, 0.2)",
+      },
+    },
+  },
+
+  plugins: [],
+}
